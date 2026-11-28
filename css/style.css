@@ -117,7 +117,16 @@ body{
 .sidebar-info{
     margin: 0;
 }
+.sidebar hr{
+    border: 0;
+    border-top: 1px solid black;
+    margin: 1.25em 0;
+}
 .menu-toggle{
+    display: none;
+}
+.mobile-only{
+    /* project description stuff */
     display: none;
 }
 
@@ -527,6 +536,15 @@ iframe{
     .mobile-menu{
         opacity: 1;
         display: block;
+    }
+    .desktop-only{
+        display: none;
+    }
+    .mobile-only{
+        display: block;
+    }
+    .sidebar hr{
+        display: none;
     }
     .things{
         grid-template-columns: repeat(1, 1fr);
