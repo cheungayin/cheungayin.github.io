@@ -1,4 +1,11 @@
+@import url('switzer.css');
+
 @font-face{
+    font-family: "bianzhidai-Ring";
+    src:url("/fonts/bianzhidai-Ring.woff") format("woff");
+}
+
+/* @font-face{
     font-family: "DinamoABCWhyte-Light";
     src:url("../fonts/DinamoABCWhyte/ABCWhyte-Light-Trial.woff") format("woff");
     src:url("../fonts/DinamoABCWhyte/ABCWhyte-Light-Trial.woff2") format("woff2");
@@ -53,14 +60,15 @@
     src:url("../fonts/DinamoABCWhyte/ABCWhyte-HeavyItalic-Trial.woff2") format("woff2");
     font-weight:heavy;
     font-style:italic;
-}
+} */
+
 body{
     background-color: white;
     font-size: 0.8em;
-    font-family: "DinamoABCWhyte-Regular", sans-serif;
+    font-family: Switzer-Regular, sans-serif;
     /* margin: 0.95em; */
     color: #000000;
-    cursor:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='50' height='60' style='fill:black;font-size:30px;'><text y='50%'>☝️</text></svg>") 16 0, auto;
+    /* cursor:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='50' height='60' style='fill:black;font-size:30px;'><text y='50%'>☝️</text></svg>") 16 0, auto; */
 }
 /* .header{
     margin-top: -0.95em;
@@ -77,15 +85,19 @@ body{
     border-bottom: 1px solid black; 
 } */
 .main-title{
-    font-weight: bolder;
+    font-family: "bianzhidai-Ring";
+    font-size: 2em;
     text-align: left;
 }
 .main-title a:link{
-    color:#000000;
+    color:#FF00FF;
 }
 .main-title a:hover{
-    cursor:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='50' height='60' style='fill:black;font-size:30px;'><text y='50%'>🏠</text></svg>") 16 0, auto;
+    cursor:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='50' height='60' style='fill:black;font-size:30px;'><text y='50%'>😝</text></svg>") 16 0, auto;
 
+}
+.main-title a:visited{
+    color:#FF00FF;
 }
 
 .layout{
@@ -202,7 +214,7 @@ body{
 }
 /* filter button style */
 .btn{
-    font-family: "DinamoABCWhyte-Regular", sans-serif;
+    font-family: Switzer-Regular, sans-serif;
     border: none;
     background-color: white;
     cursor: pointer;
@@ -235,9 +247,8 @@ body{
 }
 
 h1{
-    font-family: "DinamoABCWhyte-Bold", sans-serif;
+    font-family: Switzer-Bold, sans-serif;
     font-size: 100%;
-    font-weight: bolder;
     /* text-decoration: underline wavy; */
     background-color: #1b0fd7;
     /* padding-left: .5em;
@@ -249,16 +260,14 @@ h1{
 
 }
 h2{
-    font-family: "DinamoABCWhyte-Bold", sans-serif;
+    font-family: Switzer-Bold, sans-serif;
     font-size: 100%;
-    font-weight: bold;
     font-style:italic;
-    margin-bottom: -1em;
+    margin-bottom: -.5em;
 }
 h3{
-    font-family: "DinamoABCWhyte-Bold", sans-serif;
+    font-family: Switzer-Bold, sans-serif;
     font-size: 100%;
-    font-weight: bold;
     margin-bottom: -.5em;
 }
 
@@ -266,6 +275,9 @@ img{
     width: 100%;
     height: auto;
     border-radius: .25em;
+}
+.border{
+    border: .25px solid #000000;
 }
 div{
     margin-top: 1rem;
@@ -303,12 +315,12 @@ a:link{
 }
 a:visited{
     display: inline-block;
-    color: inherit;
+    color: #1b0fd7;
 }
 a:hover{
     color:#1b0fd7;
     text-decoration: underline dotted;
-    cursor:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='75' height='90' style='fill:black;font-size:45px;'><text y='50%'>🔗</text></svg>") 16 0, auto;
+    /* cursor:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='75' height='90' style='fill:black;font-size:45px;'><text y='50%'>🔗</text></svg>") 16 0, auto; */
 }
 a:active{
     color: #ff3000;

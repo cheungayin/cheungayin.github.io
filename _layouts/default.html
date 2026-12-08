@@ -17,15 +17,16 @@
         <aside class="sidebar">
             <div class="sidebar-top">
                 <span class="main-title">
-                    <a href="/index.html">JANICE CHEUNG</a>
+                    <a href="/index.html">Janice Cheung</a>
                 </span>
                 <button class="btn menu-toggle" aria-expanded="false" aria-controls="sidebar-info">menu</button>
             </div>
 
             <div class="sidebar-info" id="sidebar-info">
-                <p>is a designer based in Brooklyn, New York. She graduated with a Bachelor of Fine Arts (BFA) in Communication Design with a minor in Printmaking from Parsons School of Design. She is passionate about graphic communication design, specifically print production, as well as all things creative, especially when it comes to tactility.</p>
+                <p>is a designer / photographer based in Brooklyn, New York. She graduated with a Bachelor of Fine Arts (BFA) in Communication Design with a minor in Printmaking from Parsons School of Design. She is passionate about graphic communication design, especially print production, as well as all things creative, especially when it comes to tactility.</p>
 
                 <div>
+                    
                     <a href="mailto:cheungayin@gmail.com">email</a><br>
                     <a href="https://www.linkedin.com/in/cheungayin/" target="_blank">linkedin</a><br>
                     <a href="https://www.instagram.com/cheungayin_/" target="_blank">instagram</a><br>
@@ -42,14 +43,15 @@
                     <a href="/index.html">&gt; selected work :P</a><br>
                     <a href="/info.html">info</a></p>
                 {% else %}
-                    <p><a href="/index.html">selected work</a><br>
-                    <a href="/archive.html">&gt; more work in the archive!</a><br>
+                    <p><a href="/index.html">&gt; selected work</a><br>
+                    <a href="/archive.html">&gt; archive!</a><br>
                     <a href="/info.html">info</a></p>
                 {% endif %}
 
                 {% if page.description %}
                     <hr>
                     <div class="desktop-only">
+                        <h2>{{ page.project_title | default: page.title }}</h2>
                         <p>{{ page.description }}</p>
                     </div>
                 {% endif %}
