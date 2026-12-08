@@ -3,6 +3,8 @@
 @font-face{
     font-family: "bianzhidai-Ring";
     src:url("/fonts/bianzhidai-Ring.woff") format("woff");
+    src:url("/fonts/bianzhidai-Ring.woff2") format("woff2");
+    font-display: swap;
 }
 
 /* @font-face{
@@ -85,7 +87,7 @@ body{
     border-bottom: 1px solid black; 
 } */
 .main-title{
-    font-family: "bianzhidai-Ring";
+    font-family: "bianzhidai-Ring", sans-serif;
     font-size: 2em;
     text-align: left;
 }
