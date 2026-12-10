@@ -1,9 +1,9 @@
 @import url('switzer.css');
 
 @font-face{
-    font-family: "bianzhidai-Ring";
-    src:url("/fonts/bianzhidai-Ring.woff") format("woff");
-    src:url("/fonts/bianzhidai-Ring.woff2") format("woff2");
+    font-family: "ring-bianzhidai";
+    src:url("/fonts/bianzhidai-Ring.woff") format("woff"),
+        url("/fonts/bianzhidai-Ring.woff2") format("woff2");
     font-display: swap;
 }
 
@@ -87,7 +87,7 @@ body{
     border-bottom: 1px solid black; 
 } */
 .main-title{
-    font-family: "bianzhidai-Ring", sans-serif;
+    font-family: "ring-bianzhidai", sans-serif;
     font-size: 2em;
     text-align: left;
 }
