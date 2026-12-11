@@ -4,7 +4,7 @@
     font-family: "ring-bianzhidai";
     src:url("/fonts/bianzhidai-Ring.woff") format("woff"),
         url("/fonts/bianzhidai-Ring.woff2") format("woff2");
-    font-display: swap;
+    /* font-display: swap; */
 }
 
 /* @font-face{
@@ -90,6 +90,7 @@ body{
     font-family: "ring-bianzhidai", sans-serif;
     font-size: 2em;
     text-align: left;
+    font-style: italic;
 }
 .main-title a:link{
     color:#FF00FF;
